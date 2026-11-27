@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_2" data-name="레이어 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50.12 50.12">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="_레이어_1-2" data-name="레이어 1">
+    <g>
+      <line class="cls-1" x1="1.06" y1="1.06" x2="49.06" y2="49.06"/>
+      <line class="cls-1" x1="1.06" y1="49.06" x2="49.06" y2="1.06"/>
+    </g>
+  </g>
+</svg>

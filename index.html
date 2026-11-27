@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:type" content="website"> 
+    <meta property="og:title" content="2023 New year’s cake"> 
+    <meta property="og:url" content="pikant.kr/cake"> <meta property="og:description" content="2023년을 맞아 피칸트에서 새해 인사를 전합니다."> 
+    <meta property="og:image" content="img/og.png"> 
+    <!-- img size 200*100 -->
+
+    <title>New year’s cake</title>
+    <script src="main.js" defer></script>
+    <!-- <script src="https://kit.fontawesome.com/7f156b5927.js" crossorigin="anonymous"></script> -->
+    
+    <link rel="stylesheet" href="style.css">
+
+
+<!-- <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Rokkitt:wght@100;200;400&display=swap" rel="stylesheet"> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com"> 
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Lora:ital,wght@0,400;1,500&display=swap" rel="stylesheet">
+
+
+<!-- <style>
+    @import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Rokkitt:wght@200;400&display=swap');
+    </style> -->
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Lora:ital,wght@0,400;1,500&display=swap');
+        </style>
+
+</head>
+<body>
+    <section class="cake">
+
+        <section class="field">
+            <!-- <img src="img/field.svg" alt=""> -->
+            <img src="img/plate.png" alt="" class="field-item plate">
+            <img src="img/item_a/a0_all.png" alt="" class="field-item" data-category="a">
+            <img src="img/transperent.png" alt="" class="field-item" data-category="b">
+            <img src="img/transperent.png" alt="" class="field-item" data-category="c">
+            <img src="img/transperent.png" alt="" class="field-item" data-category="d">
+            <img src="img/transperent.png" alt="" class="field-item" data-category="e">
+            <img src="img/transperent.png" alt="" class="field-item" data-category="f">
+        </section>
+
+        <section class="title">
+            <div class="title__title">Decorate your New Year's Cake</div>
+            <div class="title__buttons">
+                <button class="about">About</button>
+                <button class="refresh">Refresh</button>
+                <button class="done">Done</button>
+            </div>
+        </section>
+
+        <section class="header">
+
+            <ul class="header__positions">
+                <li class="position" data-category="a" id="selected-position"><img src="img/category/a.svg" alt=""></li>
+                <li class="position" data-category="b"><img src="img/category/b.svg" alt=""></li>
+                <li class="position" data-category="c"><img src="img/category/c.svg" alt=""></li>
+                <li class="position" data-category="d"><img src="img/category/d.svg" alt=""></li>
+                <li class="position" data-category="e"><img src="img/category/e.svg" alt=""></li>
+            </ul>
+            <div class="header__items__footer">            
+                <ul class="header__items">
+                    <li class="item" data-category="a" data-item="0" id="selected-item"><img src="img/item_a/a0.png" alt=""></li>
+                    <li class="item" data-category="a" data-item="1"><img src="img/item_a/a1.png" alt=""></li>
+                    <li class="item" data-category="a" data-item="2"><img src="img/item_a/a2.png" alt=""></li>
+                    <li class="item" data-category="a" data-item="3"><img src="img/item_a/a3.png" alt=""></li>
+                    <li class="item" data-category="a" data-item="4"><img src="img/item_a/a4.png" alt=""></li>
+                    <li class="item" data-category="a" data-item="5"><img src="img/item_a/a5.png" alt=""></li>
+                    <li class="item" data-category="a" data-item="6"><img src="img/item_a/a6.png" alt=""></li>
+                    <li class="item" data-category="a" data-item="7"><img src="img/item_a/a7.png" alt=""></li>
+                </ul>
+                <footer class="footer">
+                    ⓒ 2023. Pikant all rights reserved.
+                </footer>
+            </div>
+        </section>
+    </section>
+
+
+    <div class="pop-up hidden">
+        <div class="pop-up__backgroud"></div>
+        <div class="pop-up__text">write down</div>
+        <div class="pop-up__input">
+            <input type="text" class="input-field">
+            <!-- <button class="enter">enter</button> -->
+            
+        </div>
+    </div>
+
+    <div class="pop-about hidden">
+        <div class="about__background">
+            <button class="close"><img src="img/close.svg" alt=""></button>
+            <div class="about__title">Decorate your New Year's Cake</div>
+            <div class="about__img"><img src="img/item_e/e5.png" alt=""></div>
+            <div class="about__text ko">2023년을 맞아 새해를 위한 케이크를 직접 꾸며보세요. 꾸미기를 마치고 ‘done’ 버튼을 누르면 피칸트에서 전하는 작은 새해 인사를 확인하실 수 있습니다.</div>
+            <div class="about__text en">Decorate your own cake for the new year in 2023. If you press the ‘done’ button after finishing decorating, you can check the small New Year's greetings from Pikant.</div>
+            <div class="about__credit">Design & Development by ✦Pikant✦<br />with ✦Clock_4✦</div>
+        </div>
+
+
+        </div>
+    </div>
+
+
+
+    <div class="finish">
+        <div class="finish__wish">
+            <!-- <div class="first">Pikant wishes you</div>  -->
+            <div class="second">random text will be placed!</div> 
+        </div>
+<!--  -->
+
+    </div>
+    <div class="finish__buttons">
+        <button class="again" onClick="window.location.reload()">try again
+        </button>
+        <button class="redirect"><a href="http://www.instagram.com/pikant.kr/">visit Pikant
+        </button>
+    </div>
+
+    <div class="access__pc hidden">
+        <div class="pc__background">
+            <div class="pc__text">QR 코드를 촬영해 피칸트의 새해 인사를 확인해보세요. <br/>Please scan the QR code below.</div>
+            <div class="pc__image"><img src="img/gift_icon.png" alt=""></div>
+            <div class="pc__text pc__credit">from Pikant</div>
+        </div>
+    </div>
+
+</body>
+</html>
